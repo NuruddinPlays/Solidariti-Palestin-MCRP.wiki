@@ -21,3 +21,4 @@
 ## Creative (Java)
 1. On the PMC page, click the `/GIVE CODE` button<br/>    Pada laman PMC, klik butang/tombol `/GIVE CODE`
 2. Click on either the `COPY BANNER CODE` or `COPY SHIELD CODE`, depending on which one you want to get<br/>    Klik pada sama ada butang/tombo; `COPY BANNER CODE` atau `COPY SHIELD CODE`, bergantung pada yang mana yang anda ingin dapatkan
+3. In-game, paste the copied command into the chat or a command block<br/>    Dalam permainan, tampal perintah yang disalin itu ke dalam kotak perbualan atau blok perintah
