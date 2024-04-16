@@ -8,7 +8,7 @@
 | Alternatives (if available)<br/> Alternatif (jika ada) | - | - | - |
 
 ### Notes / Nota
-* = https://modrinth.com/resourcepack/shield-corrections
+\* = https://modrinth.com/resourcepack/shield-corrections
 
 # Tutorial
 ## Survival (Java & Bedrock)
