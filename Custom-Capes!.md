@@ -1,8 +1,10 @@
+# Catalogue / Katalog
+
 |  | Palestine | Malaysia | Indonesia |
 | :---: | :---: | :---: | :---: |
-| Cape<br/>Mantel | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/a9241b99-afeb-449e-8003-814164ea7322" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/330535e9-24cc-4dae-ad56-93fa35c5a4e1" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/29c9a0d5-f606-4456-ba57-18d6be19b049" width="64"> |
-| Elytra<br/>Elitra | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/97c8e212-aa9d-4b3d-93c5-03f1af6b4a98" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/97d1adb2-d032-4463-9e8b-25a21a91fcbf" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/e0855326-59a3-4406-a3bc-57d40481593c" width="64"> |
-| Download Link<br/>Pautan Muat Turun | [⬇️](https://www.planetminecraft.com/mob-skin/palestine-flag-cape/) | [⬇️](https://www.planetminecraft.com/mob-skin/malaysia-flag-cape-6249806/) | [⬇️](https://www.planetminecraft.com/mob-skin/indonesia-flag-cape/) |
+| Cape<br/>Mantel<br/>Jubah | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/a9241b99-afeb-449e-8003-814164ea7322" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/330535e9-24cc-4dae-ad56-93fa35c5a4e1" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/29c9a0d5-f606-4456-ba57-18d6be19b049" width="64"> |
+| Elytra<br/>Elitra<br/>Sayap Kumbang | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/97c8e212-aa9d-4b3d-93c5-03f1af6b4a98" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/97d1adb2-d032-4463-9e8b-25a21a91fcbf" width="64"> | <img src="https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/assets/77572972/e0855326-59a3-4406-a3bc-57d40481593c" width="64"> |
+| Download Link<br/>Pautan Muat Turun<br/>Tautan Unduhan | [⬇️](https://www.planetminecraft.com/mob-skin/palestine-flag-cape/) | [⬇️](https://www.planetminecraft.com/mob-skin/malaysia-flag-cape-6249806/) | [⬇️](https://www.planetminecraft.com/mob-skin/indonesia-flag-cape/) |
 | Alternatives (if available)<br/> Alternatif (jika ada) | [⬇️](https://www.planetminecraft.com/mob-skin/palestine-6091380/) | [⬇️](https://www.planetminecraft.com/mob-skin/malaysia-cape/) | - |
 
 # Installation Tutorial / Tutorial Pemakaian
