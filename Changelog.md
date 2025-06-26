@@ -1,5 +1,8 @@
 # Changelog / Log Perubahan
 
+## [Release 2 (26/6/2025) [Java 1.20.1, 1.21.1 (CIT Only), Bedrock Latest]](https://github.com/NuruddinPlays/Solidariti-Palestin-MCRP/releases/tag/r2)
+- Changelog are only available in Malay as of now
+
 ## Release 1 (14/4/2024) [Java 1.20+ (CIT Only)]
 - Reorganized the pack to entirely rely on the Custom Item Texture feature of OptiFine<br/>Disusun semula pek agar bergantung sepenuhnya pada ciri Tekstur Item Tersuai OptiFine
   - This is done for flexibility reasons so that not all Sticks in the world is a flag for example<br/>Ini dilakukan atas sebab fleksibiliti supaya misalnya tidak semua Batang Kayu di dunia adalah bendera
